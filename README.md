@@ -10,7 +10,7 @@ TypeScript | React | Node.js | Manual & Automation Testing
 - 🔍 Aspiring QA Engineer — passionate about manual testing & test automation
 - 🌱 Currently learning **Playwright / Cypress** for automation testing
 - 🧪 I build apps AND test them — from cart flows to reservation wizards
-- 📫 Reach me: **your-email@example.com**
+- 📫 Reach me: **ta2002mina@gmail.com**
 
 ---
 
@@ -57,4 +57,4 @@ Restaurant site with reservation wizard, interactive floor plan, guest accounts,
 ---
 
 ## 📫 Connect
-- Email: 
+- Email: ta2002mina@gmail.com
