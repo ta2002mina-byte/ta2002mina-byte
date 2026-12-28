@@ -52,7 +52,7 @@ Restaurant site with reservation wizard, interactive floor plan, guest accounts,
 ---
 
 ## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ta2002mina-byte&show_icons=true&theme=default)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=ta2002mina-byte&show_icons=true&theme=default)
 
 ---
 
