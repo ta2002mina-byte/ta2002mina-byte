@@ -1,16 +1,60 @@
-## Hi there 👋
+# Hi, I'm Tahamina Akter Mina 👋
 
-<!--
-**ta2002mina-byte/ta2002mina-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full Stack Developer & Aspiring QA Engineer**  
+TypeScript | React | Node.js | Manual & Automation Testing
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 About Me
+- 💻 Full Stack Developer with hands-on experience building web applications
+- 🔍 Aspiring QA Engineer — passionate about manual testing & test automation
+- 🌱 Currently learning **Playwright / Cypress** for automation testing
+- 🧪 I build apps AND test them — from cart flows to reservation wizards
+- 📫 Reach me: **your-email@example.com**
+
+---
+
+## 🛠️ Tech Stack
+
+**Frontend:** TypeScript, React, Next.js, Tailwind CSS  
+**Backend:** Node.js, Express, REST APIs  
+**Database:** MongoDB / PostgreSQL  
+**Testing:** Manual Testing, Playwright (learning), Cypress (learning)  
+**Tools:** Git, GitHub, VS Code, Postman
+
+---
+
+## 🚀 Featured Projects
+
+### 🛍️ Glam Soles BD — Footwear E-commerce Platform
+Responsive e-commerce app with product browsing, categories, search, wishlist, cart, and checkout.
+- **Stack:** TypeScript, React, Node.js
+- **Repo:** [glam-soles-bd-complete-4](https://github.com/ta2002mina-byte/glam-soles-bd-complete-4)
+
+### 🍽️ NOIRE — Fine Dining Restaurant Website
+Restaurant site with reservation wizard, interactive floor plan, guest accounts, and staff admin dashboard.
+- **Stack:** TypeScript, React, Node.js
+- **Repo:** [NOIRE-pro](https://github.com/ta2002mina-byte/NOIRE-pro)
+
+### 🎟️ Eventora — Event Platform
+- **Repo:** [eventora](https://github.com/ta2002mina-byte/eventora)
+
+### 🧠 Mindloop
+- **Repo:** [mindloop](https://github.com/ta2002mina-byte/mindloop)
+
+---
+
+## 🧪 QA & Testing Focus
+- Manual testing: test cases, bug reports, checklist-based testing
+- Automation: Playwright / Cypress (in progress)
+- Testable flows covered: cart, checkout, reservation, auth, admin dashboard
+
+---
+
+## 📊 GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ta2002mina-byte&show_icons=true&theme=default)
+
+---
+
+## 📫 Connect
+- Email: 
